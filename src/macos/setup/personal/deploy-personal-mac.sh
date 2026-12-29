@@ -190,7 +190,7 @@ install_homebrew() {
 }
 
 install_git() {
-    echo "Installating Git..."
+    echo "Installing Git..."
     brew install git
     mkdir -p "$HOME"/git
 }

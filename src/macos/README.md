@@ -16,27 +16,27 @@ The `companies` folder contains scripts I built at the companies I've worked wit
 
 ### Legacy
 
-The `legacy` folder contains depricated scripts replaced elsewhere.
+The `legacy` folder contains deprecated scripts replaced elsewhere.
 
 ### Personal
 
 The `personal` folder contains opinionated scripts I've used for re-deploying my personal machine and server.
 
-**NOTE:** Personal scripts should be used in conjuction with my [Dotfiles project](https://github.com/Justintime50/dotfiles) as no configuration happens in these personal scripts.
+**NOTE:** Personal scripts should be used in conjunction with my [Dotfiles project](https://github.com/Justintime50/dotfiles) as no configuration happens in these personal scripts.
 
-### Troubleshooting
+### Maintenance
 
-The `troubleshooting` folder contains scripts that can be used to troubleshoot macOS.
+The `maintenance` folder contains scripts that can be used to maintain and troubleshoot macOS.
 
 ## Docs
 
 ### Single Commands
 
-See the [Single Commands](src/docs/single-commands.md) doc for info on useful terminal commands.
+See the [Single Commands](docs/single-commands.md) doc for info on useful terminal commands.
 
 ### Gotchas
 
-See the [Gotchas](src/docs/gotchas.md) doc for gotchas on administering macOS in enterprise.
+See the [Gotchas](docs/gotchas.md) doc for gotchas on administering macOS in enterprise.
 
 ## Usage
 
@@ -44,7 +44,7 @@ To run a script without downloading this entire project, use the following. Chan
 
 ```bash
 # NOTE: not all scripts in this project can be run this way, some require being downloaded which is the recommended approach
-bash <(curl -s https://raw.githubusercontent.com/Justintime50/os-scripting/refs/heads/main/src/linux/setup/deploy-ubuntu-server.sh)
+bash <(curl -s https://raw.githubusercontent.com/Justintime50/os-scripting/refs/heads/main/src/macos/maintenance/print-device-info.sh)
 ```
 
 ### Creating Scripts

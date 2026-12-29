@@ -20,7 +20,7 @@ Once FileVault is enabled, the user will need to punch in their password upon re
 
 ### "setpolicy" Terminal Command
 
-This terminal command is [supposedly depricated](https://www.jamf.com/jamf-nation/discussions/25933/using-pwpolicy-to-require-an-immediate-password-reset) and may be replaced or done away with in coming macOS updates.
+This terminal command is [supposedly deprecated](https://www.jamf.com/jamf-nation/discussions/25933/using-pwpolicy-to-require-an-immediate-password-reset) and may be replaced or done away with in coming macOS updates.
 
 ### DEP Prompt Not Showing
 

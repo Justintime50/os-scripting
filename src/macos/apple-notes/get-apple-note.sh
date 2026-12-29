@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Grab an single note from the Apple Notes application, returns the note as HTML
-# NOTE: This will not grab photos imbedded in notes
+# Grab a single note from the Apple Notes application, returns the note as HTML
+# NOTE: This will not grab photos embedded in notes
 
 osascript <<EOD
     tell application "Notes"

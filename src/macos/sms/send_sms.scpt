@@ -1,5 +1,5 @@
 # Send an SMS from your Mac
-# Usage: osascript send_imessage.scpt +1555555555 "Hello, here is a message."
+# Usage: osascript send_sms.scpt +1555555555 "Hello, here is a message."
 
 on run {targetBuddyPhone, targetMessage}
     tell application "Messages"

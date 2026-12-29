@@ -8,7 +8,7 @@ A development virtual machine running on Vagrant.
 
 </div>
 
-Vagrant uses a VM provider (`VirtualBox` in this instance) to spin up VM's as code. Share files between host and VM (the `src/vagrant` directory in this project is mapped to `/home/vagrant` in the devvm). The `bootstrap.sh` file is run on each provision based on instructions found in the Vagrantfile.
+Vagrant uses a VM provider (`VirtualBox` in this instance) to spin up VM's as code. Share files between host and VM (the `src/vagrant` directory in this project is mapped to `/vagrant` in the devvm). The `scripts/provision.sh` file is run on each provision based on instructions found in the Vagrantfile.
 
 ## Install
 
@@ -30,7 +30,7 @@ scripts\install.bat
 
 ## Usage
 
-Run Vagrant commands from the `src` directory.
+Run Vagrant commands from the `src/vagrant` directory.
 
 ```bash
 # Start the machine
