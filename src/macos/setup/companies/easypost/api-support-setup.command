@@ -17,10 +17,10 @@ brew install ruby
 brew install php
 brew install python
 brew install go
-brew install --cask adoptopenjdk # must come before maven, will require an admin password to install
+brew cask install adoptopenjdk # must come before maven, will require an admin password to install
 brew install maven
-brew install --cask dotnet-sdk
-brew install --cask visual-studio-code --appdir=/Users/"$USERNAME"/Applications
+brew cask install dotnet-sdk
+brew cask install visual-studio-code --appdir=/Users/"$USERNAME"/Applications
 
 # We switch the Homebrew instance ownership to the user instead of epadmin here
 sudo chown -R "$USERNAME" "$(brew --prefix)"/*
