@@ -50,7 +50,7 @@ echo "$PASSWORD" | sudo -S /System/Library/CoreServices/RemoteManagement/ARDAgen
 
 # Install Google Chrome
 echo "Installing apps..."
-brew cask install google-chrome
+brew install --cask google-chrome
 
 # Force a password reset on the *current* user upon login
 echo "Cleaning up..."

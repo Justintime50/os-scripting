@@ -15,7 +15,7 @@ install_dependencies() {
 }
 
 setup_vagrant() {
-    cd src || exit 1
+    cd "$(dirname "$0")/.." || exit 1
     vagrant up
 }
 

@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -eu
+
 # This script updates all packages and reboots the system
 
 main() {

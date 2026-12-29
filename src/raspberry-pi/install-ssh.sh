@@ -6,8 +6,8 @@ main() {
     sudo apt-get install openssh-server
 
     echo "Enabling SSH on boot and turning it on..."
-    systemctl enable sshd
-    systemctl start sshd
+    sudo systemctl enable sshd
+    sudo systemctl start sshd
 }
 
 main

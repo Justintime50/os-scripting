@@ -4,6 +4,28 @@
 # Add User macOS Script
 # =====================
 
+read_yes_no() {
+    while true; do
+        echo "$1"
+        if ! read -r YES_NO; then
+            exit 1
+        fi
+        case "$YES_NO" in
+        y | Y)
+            echo "yes"
+            return 0
+            ;;
+        n | N)
+            echo "no"
+            return 0
+            ;;
+        *)
+            echo "y or n (Boolean) input required"
+            ;;
+        esac
+    done
+}
+
 { # Wrap script in error logging
 
     # Check that the EPENROLL volume is mounted and named properly, otherwise installing apps won't work
@@ -53,13 +75,8 @@
     echo "epadmin password matched"
 
     # Setup user groups
-    echo "Is this an administrative user? (y/N)"
-    read -r GROUP_ADD
-    case $GROUP_ADD in
-    y | Y) echo "yes" ;;
-    n | N) echo "no" ;;
-    *) echo "y or n (Boolean) input required" ;; # TODO: This doesn't repeat the prompt if the user clicks something other than y or n, it actually just continues
-    esac
+    read_yes_no "Is this an administrative user? (y/N)"
+    GROUP_ADD=$YES_NO
 
     if [[ $GROUP_ADD = "n" || $GROUP_ADD = "N" ]]; then
         SECONDARY_GROUPS="staff _lpadmin" # for a non-admin user
@@ -72,13 +89,8 @@
     temp=$TMPDIR$(uuidgen)
     mkdir -p "$temp"/mount
 
-    echo "Have you downloaded default assets to EPENROLL? (y/N)"
-    read -r ASSETCHOICE
-    case $ASSETCHOICE in
-    y | Y) echo "yes" ;;
-    n | N) echo "no" ;;
-    *) echo "y or n (Boolean) input required" ;; # TODO: This doesn't repeat the prompt if the user clicks something other than y or n, it actually just continues
-    esac
+    read_yes_no "Have you downloaded default assets to EPENROLL? (y/N)"
+    ASSETCHOICE=$YES_NO
 
     if [[ $ASSETCHOICE = "n" || $ASSETCHOICE = "N" ]]; then
         echo "Downloading Assets..."
@@ -92,13 +104,8 @@
     fi
 
     # Install Meraki Agent
-    echo "Has this machine been imaged or ever had the Meraki agent installed on it? (y/N)"
-    read -r MERAKICHOICE
-    case "$MERAKICHOICE" in
-    y | Y) echo "yes" ;;
-    n | N) echo "no" ;;
-    *) echo "y or n (Boolean) input required" ;; # TODO: This doesn't repeat the prompt if the user clicks something other than y or n, it actually just continues
-    esac
+    read_yes_no "Has this machine been imaged or ever had the Meraki agent installed on it? (y/N)"
+    MERAKICHOICE=$YES_NO
 
     if [[ $MERAKICHOICE = "n" || $MERAKICHOICE = "N" ]]; then
         echo "Please deploy agent from the Meraki DEP console"
@@ -127,7 +134,7 @@
     done
 
     # User Creation Finished
-    echo "Created user #$USERID: $NEWUSERNAME ($FULLNAME)"
+    echo "Created user #$(id -u "$NEWUSERNAME"): $NEWUSERNAME ($FULLNAME)"
 
     # Copy Viscosity default prefs + Dock Default Prefs
     echo "Copying Viscosity preferences"
