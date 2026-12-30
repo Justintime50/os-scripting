@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Grab all notes from the Apple Notes application, returns all the notes as a single HTML blob
-# NOTE: This will not grab photos imbedded in notes
+# NOTE: This will not grab photos embedded in notes
 # https://support.apple.com/guide/textedit/work-with-html-documents-txted0b6cd61/mac
 
 echo "Getting all Apple Notes, this could take some time..."

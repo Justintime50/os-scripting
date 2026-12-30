@@ -16,7 +16,7 @@ EXIT /B 0
 EXIT /B 0
 
 :setup_vagrant
-    cd src
+    cd /d "%~dp0.."
     vagrant up
 EXIT /B 0
 

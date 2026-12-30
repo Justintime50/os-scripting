@@ -61,7 +61,7 @@ EOD
 
     # Turn on Firewall
     echo "Turning on firewall..."
-    echo "$PASSWORD" | sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on
+    echo "$PASSWORD" | sudo -S /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on
 
     # Enable Remote Management (will require additional configuration through System Preferences for Mojave 10.14 and higher)
     echo "Turning on remote management & login..."
@@ -87,7 +87,7 @@ EOD
     # Setup the navbar
     echo "Setting up navbar..."
     defaults write com.apple.menuextra.clock DateFormat -string "EEE MMM d  j:mm a"
-    defaults write com.apple.menuextra.battery ShowPercent ShowPercent -bool YES
+    defaults write com.apple.menuextra.battery ShowPercent -bool YES
 
     # Setup Trackpad
     echo "Setting up the Trackpad..."
@@ -190,7 +190,7 @@ install_homebrew() {
 }
 
 install_git() {
-    echo "Installating Git..."
+    echo "Installing Git..."
     brew install git
     mkdir -p "$HOME"/git
 }
@@ -219,7 +219,7 @@ cleanup() {
     echo "Rebooting..."
     sleep 5
     history -c
-    echo "$PASSWORD" | sudo reboot
+    echo "$PASSWORD" | sudo -S reboot
 }
 
 main

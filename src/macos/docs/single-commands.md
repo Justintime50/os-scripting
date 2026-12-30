@@ -19,13 +19,13 @@ sudo dscl . delete /Users/username # remove user
 sudo rm -rf /Users/username # remove home folder
 ```
 
-## Enable/Disable FileVault
+## Disable FileVault
 
 ```bash
 sudo fdesetup disable
 ```
 
-## Disable Filevault (requires restart, 0 for disabled, 1 for enabled)
+## Disable Firewall (requires restart, 0 for disabled, 1 for enabled)
 
 ```bash
 sudo defaults write /Library/Preferences/com.apple.alf globalstate -int 0
@@ -70,7 +70,7 @@ sudo softwareupdate -l -i -a
 id -G USERNAME
 ```
 
-## Add admin permisisons
+## Add admin permissions
 
 ```bash
 dseditgroup -o edit -a USERNAME admin
