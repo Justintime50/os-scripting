@@ -10,19 +10,15 @@ A collection of macOS scripts that can be used to automate deploying and adminis
 
 ## Scripts
 
-### Companies
+### Setup
 
-The `companies` folder contains scripts I built at the companies I've worked with either for deploying machines or troubleshooting issues.
+The `setup` folder contains scripts I built at the companies I've worked with either for deploying machines or troubleshooting issues, grouped by company (`buyboxexperts`, `easypost`).
+
+Personal Mac setup now lives in my [Dotfiles project](https://github.com/Justintime50/dotfiles).
 
 ### Legacy
 
 The `legacy` folder contains deprecated scripts replaced elsewhere.
-
-### Personal
-
-The `personal` folder contains opinionated scripts I've used for re-deploying my personal machine and server.
-
-**NOTE:** Personal scripts should be used in conjunction with my [Dotfiles project](https://github.com/Justintime50/dotfiles) as no configuration happens in these personal scripts.
 
 ### Maintenance
 
